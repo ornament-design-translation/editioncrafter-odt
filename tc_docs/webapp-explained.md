@@ -12,6 +12,31 @@ reading that package's source and from checking the live data in `public/`
 (December 2026). Each fault says whether it was **tested** or **read from
 the code**.
 
+<!-- toc -->
+## Contents
+
+- [What it needs](#what-it-needs)
+- [What happens when someone visits](#what-happens-when-someone-visits)
+  - [1. The page loads](#1-the-page-loads)
+  - [2. The database](#2-the-database)
+  - [3. The up-front load (the slow part)](#3-the-up-front-load-the-slow-part)
+  - [4. The sidebar](#4-the-sidebar)
+  - [5. Opening a page](#5-opening-a-page)
+- [The files in each document folder, and which ones are used](#the-files-in-each-document-folder-and-which-ones-are-used)
+  - [Where the files are](#where-the-files-are)
+  - [What the viewer does with each file](#what-the-viewer-does-with-each-file)
+- [Critical faults](#critical-faults)
+  - [1. One failed request stops the viewer for the rest of the visit (tested)](#1-one-failed-request-stops-the-viewer-for-the-rest-of-the-visit-tested)
+  - [2. Every visit downloads everything before showing anything (read from the code; sizes measured)](#2-every-visit-downloads-everything-before-showing-anything-read-from-the-code-sizes-measured)
+  - [3. Broken image data from Corpora (tested)](#3-broken-image-data-from-corpora-tested)
+  - [4. Every thumbnail is distorted (read from the code; image sizes tested)](#4-every-thumbnail-is-distorted-read-from-the-code-image-sizes-tested)
+  - [5. 452 motif tags are invisible to search (tested)](#5-452-motif-tags-are-invisible-to-search-tested)
+  - [6. Outside services needed on every visit (read from the code)](#6-outside-services-needed-on-every-visit-read-from-the-code)
+- [Smaller problems (read from the code)](#smaller-problems-read-from-the-code)
+- [What would help most](#what-would-help-most)
+
+<!-- tocstop -->
+
 ## What it needs
 
 | Input | Where | What it's used for |

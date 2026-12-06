@@ -14,6 +14,29 @@ was **tested** or **read from the code**. None has been tested in a browser yet.
 For how the viewer loads and where it fails, see
 [webapp-explained.md](webapp-explained.md).
 
+<!-- toc -->
+## Contents
+
+- [What is generic now](#what-is-generic-now)
+- [What "build" means in this guide](#what-build-means-in-this-guide)
+- [How deep does the change go?](#how-deep-does-the-change-go)
+- [Level 1: `data/config.json`](#level-1-dataconfigjson)
+- [Level 2: pages, navbar, branding](#level-2-pages-navbar-branding)
+  - [Add a page](#add-a-page)
+  - [Share one layout (recommended before adding several pages)](#share-one-layout-recommended-before-adding-several-pages)
+  - [Branding](#branding)
+  - [Content written in Markdown](#content-written-in-markdown)
+- [Level 3: CSS](#level-3-css)
+- [Level 4: your own React components](#level-4-your-own-react-components)
+  - [Use the plain viewer with notes, glossary or a third pane](#use-the-plain-viewer-with-notes-glossary-or-a-third-pane)
+  - [Pages that query the database](#pages-that-query-the-database)
+  - [Record List: pass `layers`](#record-list-pass-layers)
+- [Level 5: the data](#level-5-the-data)
+- [Level 6: things that need a change to EditionCrafter](#level-6-things-that-need-a-change-to-editioncrafter)
+- [Checklist for a new feature](#checklist-for-a-new-feature)
+
+<!-- tocstop -->
+
 ## What is generic now
 
 | Part | File | State |

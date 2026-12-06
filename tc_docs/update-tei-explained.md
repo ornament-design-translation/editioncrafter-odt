@@ -14,6 +14,22 @@ for.
 
 The code is in `src/scripts/tei.mjs`, in the function `updateTEI`.
 
+<!-- toc -->
+## Contents
+
+- [The idea in one picture](#the-idea-in-one-picture)
+- [Step by step](#step-by-step)
+  - [1. Check the input folder is there](#1-check-the-input-folder-is-there)
+  - [2. Download everything from Corpora](#2-download-everything-from-corpora)
+  - [3. Build the motif list](#3-build-the-motif-list)
+  - [4. Go through every series in Corpora, one at a time](#4-go-through-every-series-in-corpora-one-at-a-time)
+- [What it changes, and what it doesn't](#what-it-changes-and-what-it-doesnt)
+- [Things that can catch you out](#things-that-can-catch-you-out)
+- [Where it fits](#where-it-fits)
+- [Related commands](#related-commands)
+
+<!-- tocstop -->
+
 ## The idea in one picture
 
 A TEI file has two main parts:

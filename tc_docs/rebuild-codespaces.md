@@ -15,6 +15,24 @@ The GitHub Action that deploys the site does **not** do any of this. It only
 runs `astro build` on what is committed. The rebuild is done by hand and the
 result is committed.
 
+<!-- toc -->
+## Contents
+
+- [How the data flows](#how-the-data-flows)
+- [What the Codespace sets up for you](#what-the-codespace-sets-up-for-you)
+- [Steps](#steps)
+  - [1. Refresh the TEI (skip if `data/processing_output/` is already current)](#1-refresh-the-tei-skip-if-dataprocessing_output-is-already-current)
+  - [2. Clear the old document folders](#2-clear-the-old-document-folders)
+  - [3. Generate the document folders](#3-generate-the-document-folders)
+  - [4. Generate the database](#4-generate-the-database)
+  - [5. Verify](#5-verify)
+  - [6. Preview](#6-preview)
+  - [7. Commit and deploy](#7-commit-and-deploy)
+  - [8. Check the live site](#8-check-the-live-site)
+- [If something goes wrong](#if-something-goes-wrong)
+
+<!-- tocstop -->
+
 ## How the data flows
 
 ```

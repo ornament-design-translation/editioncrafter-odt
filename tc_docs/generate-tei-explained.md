@@ -17,6 +17,22 @@ The code is in `bin/corpora.js` and in `pullData` and `writeFullTEI` in
 > The repo README says the default mode looks at `data/processing_input`.
 > It actually looks at **`data/for_processing/`**.
 
+<!-- toc -->
+## Contents
+
+- [⚠️ The one thing to know](#️-the-one-thing-to-know)
+- [Three ways to run it](#three-ways-to-run-it)
+- [Step by step](#step-by-step)
+  - [1. Decide which series to make](#1-decide-which-series-to-make)
+  - [2. Download everything from Corpora](#2-download-everything-from-corpora)
+  - [3. Pick out the matching series](#3-pick-out-the-matching-series)
+  - [4. Build each file from scratch](#4-build-each-file-from-scratch)
+  - [5. Save](#5-save)
+- [Things that can catch you out](#things-that-can-catch-you-out)
+- [Where it fits](#where-it-fits)
+
+<!-- tocstop -->
+
 ## ⚠️ The one thing to know
 
 **It replaces files in `data/processing_output/` with untagged versions.**

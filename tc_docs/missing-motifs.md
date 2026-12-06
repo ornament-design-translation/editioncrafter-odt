@@ -5,6 +5,22 @@ is built from) and Corpora's motif list as it was that day.
 Full detail, including every page each tag is on, is in
 [`missing-motifs.csv`](missing-motifs.csv).
 
+<!-- toc -->
+## Contents
+
+- [The short version](#the-short-version)
+- [A. The 61 missing IDs](#a-the-61-missing-ids)
+  - [1 · In Corpora now, but missing from the files' motif lists](#1--in-corpora-now-but-missing-from-the-files-motif-lists)
+  - [2 · A motif group, which can't be used as a tag](#2--a-motif-group-which-cant-be-used-as-a-tag)
+  - [3 · Spelling or word-order variant of an existing motif](#3--spelling-or-word-order-variant-of-an-existing-motif)
+  - [4 · Needs an editor's decision](#4--needs-an-editors-decision)
+  - [5 · Not a motif](#5--not-a-motif)
+- [B. Tags that work today but would break after a refresh](#b-tags-that-work-today-but-would-break-after-a-refresh)
+- [Suggested order of work](#suggested-order-of-work)
+- [How this was produced](#how-this-was-produced)
+
+<!-- tocstop -->
+
 ## The short version
 
 - The TEI files tag image areas with **61 motif IDs that don't appear in any

@@ -18,6 +18,22 @@ when the vocabulary has changed in Corpora but nothing else needs updating.
 The code is in `bin/motifs.js` and in `updateMotifsAll`, `updateMotifs` and
 `writeMotifs` in `src/scripts/tei.mjs`.
 
+<!-- toc -->
+## Contents
+
+- [The idea in one picture](#the-idea-in-one-picture)
+- [Step by step (whole-folder mode, the usual way)](#step-by-step-whole-folder-mode-the-usual-way)
+  - [1. Check the input folder is there](#1-check-the-input-folder-is-there)
+  - [2. Download the motif list from Corpora](#2-download-the-motif-list-from-corpora)
+  - [3. Build the motif list](#3-build-the-motif-list)
+  - [4. Go through every file in `data/for_processing/`](#4-go-through-every-file-in-datafor_processing)
+- [Other ways to run it](#other-ways-to-run-it)
+- [What it changes, and what it doesn't](#what-it-changes-and-what-it-doesnt)
+- [Things that can catch you out](#things-that-can-catch-you-out)
+- [Where it fits](#where-it-fits)
+
+<!-- tocstop -->
+
 ## The idea in one picture
 
 ```

@@ -19,6 +19,23 @@ directly.
 This is a separate program, the EditionCrafter command-line tool
 (`@cu-mkp/editioncrafter-cli`, version `1.3.0-beta.8`), not code in this repo.
 
+<!-- toc -->
+## Contents
+
+- [What comes out](#what-comes-out)
+- [Step by step](#step-by-step)
+  - [1. List the files](#1-list-the-files)
+  - [2. Read the file and check its basic shape](#2-read-the-file-and-check-its-basic-shape)
+  - [3. Convert the whole document to web form](#3-convert-the-whole-document-to-web-form)
+  - [4. Go through each page image](#4-go-through-each-page-image)
+  - [5. Write the manifest](#5-write-the-manifest)
+  - [6. Save everything](#6-save-everything)
+- [What it doesn't do](#what-it-doesnt-do)
+- [Things that can catch you out](#things-that-can-catch-you-out)
+- [Where it fits](#where-it-fits)
+
+<!-- tocstop -->
+
 ## What comes out
 
 For a TEI file called `das_new_thierbüchlein.xml`:

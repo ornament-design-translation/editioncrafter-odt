@@ -19,6 +19,20 @@ there.
 This is part of the EditionCrafter command-line tool, version `1.3.0-beta.8`.
 The `1.3.0` release leaves out the document IDs the site needs.
 
+<!-- toc -->
+## Contents
+
+- [What's in it](#whats-in-it)
+- [Step by step](#step-by-step)
+  - [1. Start a fresh file](#1-start-a-fresh-file)
+  - [2. Go through the files one by one, in alphabetical order](#2-go-through-the-files-one-by-one-in-alphabetical-order)
+  - [3. Close the file](#3-close-the-file)
+- [What the site does with it](#what-the-site-does-with-it)
+- [Things that can catch you out](#things-that-can-catch-you-out)
+- [Where it fits](#where-it-fits)
+
+<!-- tocstop -->
+
 ## What's in it
 
 Think of it as a set of linked lists:
