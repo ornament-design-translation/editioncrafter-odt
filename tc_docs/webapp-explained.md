@@ -81,6 +81,86 @@ The address, including selected tags (`?tagsLeft=…`), can be bookmarked or
 shared. It contains the document's `local_id`, so **renaming a document
 breaks shared links**.
 
+## The files in each document folder, and which ones are used
+
+`editioncrafter process` writes every piece of text **twice**, in two formats:
+
+- **TEI (`.xml`)**: the scholarly source format. Browsers can't display it
+  directly.
+- **HTML (`.html`)**: the same content converted so a browser can style it. Each
+  TEI element keeps its name with `tei-` in front (`<p>` → `<tei-p>`), so the
+  structure is kept and only the format changes.
+
+It also writes the text at **three levels**: the whole document, each whole
+text (transcription, translation), and each page.
+
+### Where the files are
+
+For a document whose `local_id` is `<doc>`, in the repo:
+
+```
+public/<doc>/
+├── iiif/manifest.json
+├── tei/
+│   ├── index.xml                     ← whole document, TEI
+│   ├── <text>/index.xml              ← one whole text, TEI
+│   └── <text>/<page>.xml             ← one page of one text, TEI
+└── html/
+    ├── index.html                    ← whole document, HTML
+    ├── <text>/index.html             ← one whole text, HTML
+    └── <text>/<page>.html            ← one page of one text, HTML
+```
+
+- `<doc>`: the TEI file name without `.xml`, e.g. `caryatidum`
+- `<text>`: the `xml:id` of each `<text>` element in the TEI: `transcription`
+  and `translation` in this project
+- `<page>`: the `xml:id` of each `<surface>`, usually `f0001`, `f0002`, …, but
+  whatever the TEI says (e.g. `caryatidum` uses `f000`)
+
+On the live site each path is served at
+`https://ornament-design-translation.github.io/editioncrafter-odt/<doc>/…`.
+For example, `public/a_book_of_ornaments_useful_for_jewellers/html/transcription/f0001.html` is
+`https://ornament-design-translation.github.io/editioncrafter-odt/a_book_of_ornaments_useful_for_jewellers/html/transcription/f0001.html`.
+(The manifests currently spell these addresses with a double slash,
+`…/editioncrafter-odt//a_book_of_ornaments_useful_for_jewellers/…`, which the server accepts.)
+
+A page with no transcription or translation in the TEI has no
+`<text>/<page>.*` files for that text.
+
+### What the viewer does with each file
+
+| Path (in `public/`) | Contents | Used by the viewer? |
+|---|---|---|
+| `<doc>/iiif/manifest.json` | Pages, images, tag outlines, and links to the page files below | **Yes, at startup**, for all 152 documents |
+| `<doc>/html/index.html` | The whole TEI file, header included, as HTML (e.g. 812 KB for `caryatidum`) | **Yes, at startup**, for all 152 documents, but **only to read the motif names** from the header's motif list |
+| `<doc>/tei/index.xml` | An exact copy of the source TEI file (680 KB for `caryatidum`) | **No** |
+| `<doc>/tei/<text>/index.xml` | One whole text, TEI | **No** |
+| `<doc>/html/<text>/index.html` | One whole text, HTML | **No** |
+| `<doc>/html/<text>/<page>.html` | One page's text, HTML | **Yes, when that page is opened.** This is the text shown beside the image |
+| `<doc>/tei/<text>/<page>.xml` | The same page's text, TEI | **Yes, when that page is opened.** Shown when the pane is switched to its XML view |
+
+For each page, then, the HTML is for reading and the XML is the "show me the
+source" view. The manifest links to both, by full address, under each page's
+annotations.
+
+Points to note:
+
+- **Unused files are still generated.** `<doc>/tei/index.xml` and the
+  whole-text `<doc>/tei/<text>/index.xml` / `<doc>/html/<text>/index.html` are
+  never requested by the viewer. They are harmless, add nothing to load time,
+  and could serve as a download of the source.
+- **`<doc>/html/index.html` is the expensive one.** It makes up most of the
+  28 MB HTML part of the startup download (fault 2). Every document's header
+  carries the same motif list, so each visit downloads 152 copies of one
+  vocabulary just to learn the motif names. The database already holds those
+  names, so the viewer could read them from there. That would be a change
+  to the EditionCrafter package.
+- **The whole-document files include the header**, so the motif list inside
+  `<doc>/tei/index.xml` and `<doc>/html/index.html` goes out of date exactly
+  as the TEI file's does.
+- **Hand edits are overwritten.** All of these are regenerated from the TEI
+  on every rebuild. Edit the TEI, not these files.
+
 ## Critical faults
 
 ### 1. One failed request stops the viewer for the rest of the visit (tested)
