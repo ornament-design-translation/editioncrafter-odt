@@ -30,7 +30,7 @@ For how the viewer loads and where it fails, see
 - [Level 4: your own React components](#level-4-your-own-react-components)
   - [Use the plain viewer with notes, glossary or a third pane](#use-the-plain-viewer-with-notes-glossary-or-a-third-pane)
   - [Pages that query the database](#pages-that-query-the-database)
-  - [Record List: pass `layers`](#record-list-pass-layers)
+  - [The Record List page](#the-record-list-page)
 - [Level 5: the data](#level-5-the-data)
 - [Level 6: things that need a change to EditionCrafter](#level-6-things-that-need-a-change-to-editioncrafter)
 - [Checklist for a new feature](#checklist-for-a-new-feature)
@@ -42,7 +42,7 @@ For how the viewer loads and where it fails, see
 | Part | File | State |
 |---|---|---|
 | Home page (the viewer) | `src/pages/index.astro` | Template default. Shows Tag Explorer, because `config.json` has `"tagExplorer": "true"` |
-| Record list | `src/pages/records.astro` | Template default |
+| Record list | `src/pages/records.astro` | Template default. **Empty for O:D:T** (see [The Record List page](#the-record-list-page)) but still linked from the navbar |
 | About page | `src/pages/about.astro` | **Placeholder "Lorem ipsum" text** |
 | Navbar | `src/components/Navbar.astro` | EditionCrafter logo and name, two links |
 | Favicon | `public/ec_logo.svg` | EditionCrafter logo |
@@ -355,13 +355,28 @@ Notes:
   `/editioncrafter-odt/#/ec/<local_id>_<page>/f/-1/g`; add `?tagsLeft=<xml_id>`
   to preselect a motif.
 
-### Record List: pass `layers`
+### The Record List page
 
-**Possible fault (read from the code, not tested):** each record on the Record
-List page draws a phrase table that starts with `Object.keys(ctx.layers)`.
-`records.astro` passes no `layers`, so this would throw as soon as a record
-is drawn, and the page would go blank. The fix is one line in
-`records.astro`:
+**For O:D:T the Record List page is empty.** It shows "Records (0)", and
+both of its sidebar filter lists are empty. *(Read from the code and checked
+against `public/odt-dec-2026.sqlite`; not opened in a browser.)*
+
+The reason is that it lists **tagged text**, and O:D:T tags **images**:
+
+- A *record* is a tagged text division (TEI `<div>`) in a transcription or
+  translation, listed with the tagged phrases (`<seg>`) inside it. That
+  suits an edition whose entries are text, such as the Making and Knowing
+  manuscript's recipes.
+- O:D:T tags areas of the images (TEI `<zone>`) instead. All 20,399 elements in
+  the December 2026 database are zones, and there are no `div` or `seg`
+  elements, so the page has nothing to list.
+
+The page and its navbar link came with the template, and the site still
+includes them. If O:D:T ever tags its transcriptions with `<div>` and
+`<seg>`, the page would start listing them after the next database
+regeneration. In that case, also pass `layers` in `records.astro`. Each
+record draws a phrase table that starts with `Object.keys(ctx.layers)`, and
+without `layers` that would throw as soon as the first record is drawn:
 
 ```astro
 <RecordList
@@ -373,7 +388,8 @@ is drawn, and the page would go blank. The fix is one line in
 />
 ```
 
-Check the live Record List page before and after.
+`layers` lists the text layers the phrase table can switch between, in the
+same form as `transcriptionTypes`.
 
 ## Level 5: the data
 
