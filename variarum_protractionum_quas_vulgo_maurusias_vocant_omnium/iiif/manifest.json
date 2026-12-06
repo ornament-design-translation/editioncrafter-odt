@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/manifest.json",
+	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -47,76 +47,76 @@
 			},
 			"annotations": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/tei/transcription/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/tei/translation/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/html/transcription/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/html/translation/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0001"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -133,7 +133,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -145,24 +145,19 @@
 					"Variarum Protractio… (5)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3365-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755171"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -179,7 +174,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0006"
 						}
 					]
 				}
@@ -191,24 +186,19 @@
 					"Variarum Protractio… (6)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3366-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755170"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -225,7 +215,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0008"
 						}
 					]
 				}
@@ -237,24 +227,19 @@
 					"Variarum Protractio… (8)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3368-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755169"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -271,7 +256,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -283,24 +268,19 @@
 					"Variarum Protractio… (9)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3369-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755168"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -317,7 +297,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0010"
 						}
 					]
 				}
@@ -329,24 +309,19 @@
 					"Variarum Protractio… (10)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3370-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755167"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -363,7 +338,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -375,24 +350,19 @@
 					"Variarum Protractio… (11)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3371-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755166"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -409,7 +379,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0012"
 						}
 					]
 				}
@@ -421,24 +391,19 @@
 					"Variarum Protractio… (12)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3372-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755165"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -455,7 +420,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0013"
 						}
 					]
 				}
@@ -467,24 +432,19 @@
 					"Variarum Protractio… (13)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3373-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755164"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -501,7 +461,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0014"
 						}
 					]
 				}
@@ -513,24 +473,19 @@
 					"Variarum Protractio… (14)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3374-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755163"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -547,7 +502,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0015"
 						}
 					]
 				}
@@ -559,24 +514,19 @@
 					"Variarum Protractio… (15)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3375-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755162"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -593,7 +543,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0016"
 						}
 					]
 				}
@@ -605,24 +555,19 @@
 					"Variarum Protractio… (16)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3376-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755161"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -639,7 +584,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0017"
 						}
 					]
 				}
@@ -651,24 +596,19 @@
 					"Variarum Protractio… (17)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3377-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755160"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -685,7 +625,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0018"
 						}
 					]
 				}
@@ -697,24 +637,19 @@
 					"Variarum Protractio… (18)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3371-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755166"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -731,7 +666,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0019"
 						}
 					]
 				}
@@ -743,24 +678,19 @@
 					"Variarum Protractio… (19)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3372-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755165"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -777,7 +707,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0020"
 						}
 					]
 				}
@@ -789,24 +719,19 @@
 					"Variarum Protractio… (20)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3373-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755164"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -823,7 +748,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0021"
 						}
 					]
 				}
@@ -835,24 +760,19 @@
 					"Variarum Protractio… (21)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3374-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755163"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -869,7 +789,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0022"
 						}
 					]
 				}
@@ -881,24 +801,19 @@
 					"Variarum Protractio… (22)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3375-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755162"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -915,7 +830,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0023"
 						}
 					]
 				}
@@ -927,24 +842,19 @@
 					"Variarum Protractio… (23)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3376-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755161"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -961,7 +871,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//variarum_protractionum_quas_vulgo_maurusias_vocant_omnium/iiif/canvas/f0024"
 						}
 					]
 				}
@@ -973,12 +883,7 @@
 					"Variarum Protractio… (24)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "The Victoria and Albert Museum",
-				"Identifier": "E.3377-1928",
-				"URI": "https://collections.vam.ac.uk/item/O755160"
-			}
+			"annotations": []
 		}
 	],
 	"label": {

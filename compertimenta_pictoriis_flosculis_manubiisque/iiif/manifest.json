@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/manifest.json",
+	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -1361,81 +1361,76 @@
 					}
 				},
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/tei/transcription/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/tei/translation/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/html/transcription/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/html/translation/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0001"
 						}
 					]
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6159",
-				"URI": "https://id.rijksmuseum.nl/200484586"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1452,7 +1447,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -2417,24 +2412,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12624",
-				"URI": "https://id.rijksmuseum.nl/200430154"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -2451,7 +2441,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -6118,24 +6108,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12626",
-				"URI": "https://id.rijksmuseum.nl/200430156"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -6152,7 +6137,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -7712,24 +7697,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12623",
-				"URI": "https://id.rijksmuseum.nl/200430153"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -7746,7 +7726,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0006"
 						}
 					]
 				}
@@ -9411,24 +9391,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12627",
-				"URI": "https://id.rijksmuseum.nl/200430157"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -9445,7 +9420,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0007"
 						}
 					]
 				}
@@ -11423,24 +11398,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12615",
-				"URI": "https://id.rijksmuseum.nl/200430145"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -11457,7 +11427,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0008"
 						}
 					]
 				}
@@ -13312,24 +13282,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6160",
-				"URI": "https://id.rijksmuseum.nl/200484617"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -13346,7 +13311,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -13758,24 +13723,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12629",
-				"URI": "https://id.rijksmuseum.nl/200430159"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -13792,7 +13752,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0010"
 						}
 					]
 				}
@@ -16863,24 +16823,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6161",
-				"URI": "https://id.rijksmuseum.nl/200484619"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -16897,7 +16852,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -18817,24 +18772,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6162",
-				"URI": "https://id.rijksmuseum.nl/200484620"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -18851,7 +18801,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0012"
 						}
 					]
 				}
@@ -20184,24 +20134,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6163",
-				"URI": "https://id.rijksmuseum.nl/200484621"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -20218,7 +20163,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0013"
 						}
 					]
 				}
@@ -22089,24 +22034,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6164",
-				"URI": "https://id.rijksmuseum.nl/200484623"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -22123,7 +22063,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//compertimenta_pictoriis_flosculis_manubiisque/iiif/canvas/f0014"
 						}
 					]
 				}
@@ -24348,12 +24288,7 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1888-A-12628",
-				"URI": "https://id.rijksmuseum.nl/200430158"
-			}
+			]
 		}
 	],
 	"label": {

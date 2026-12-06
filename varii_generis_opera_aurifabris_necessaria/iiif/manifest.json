@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/manifest.json",
+	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -739,81 +739,76 @@
 					}
 				},
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/tei/transcription/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/tei/translation/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/html/transcription/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/html/translation/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0001"
 						}
 					]
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-8205",
-				"URI": "https://id.rijksmuseum.nl/200485192"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -830,7 +825,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0002"
 						}
 					]
 				}
@@ -2740,24 +2735,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-8206",
-				"URI": "https://id.rijksmuseum.nl/200485199"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -2774,7 +2764,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -4187,24 +4177,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-8207",
-				"URI": "https://id.rijksmuseum.nl/200485200"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -4221,7 +4206,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -5270,24 +5255,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-8208",
-				"URI": "https://id.rijksmuseum.nl/200485203"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -5304,7 +5284,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//varii_generis_opera_aurifabris_necessaria/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -6381,12 +6361,7 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-8209",
-				"URI": "https://id.rijksmuseum.nl/200485205"
-			}
+			]
 		}
 	],
 	"label": {
