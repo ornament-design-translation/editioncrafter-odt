@@ -26,27 +26,74 @@ For how the viewer loads and where it fails, see
 | Page titles | each page's `<title>` | "EditionCrafter", "Record List", "About" |
 | Colours, fonts, viewer layout | inside the EditionCrafter package | Package defaults (dark red `#792421`, Google Fonts) |
 
+## What "build" means in this guide
+
+Three different things get built, by three different commands. They are run
+from the top folder of this repo (`editioncrafter-odt/`).
+
+| Build | What it makes | Command | When it's needed |
+|---|---|---|---|
+| **Site build** | The website itself: Astro turns `src/`, `data/config.json` and everything in `public/` into finished pages in `dist/` | `npm run build` | After any change to `src/`, `data/config.json` or `public/` |
+| **Document folders** | One folder per TEI document, `public/<doc>/` (manifest, HTML and XML of the text) | `editioncrafter process -f data/processing_output -o public -u https://ornament-design-translation.github.io/editioncrafter-odt` | After the TEI files change |
+| **Database** | The single `.sqlite` file in `public/` behind the document list, filters and tag search | `editioncrafter database -f data/processing_output -o public/odt-<month>-<year>.sqlite`, then set `dbUrl` in `data/config.json` to the new file | After the TEI files change |
+
+The site build is the one meant by "rebuild" below unless another is named.
+
+**Site build, in practice:**
+
+- **You don't run it to publish.** Pushing to `main` starts
+  `.github/workflows/deploy.yml`, which runs `npm install` and
+  `npm run build` on GitHub and publishes `dist/` to GitHub Pages. It takes
+  a few minutes; progress is on the repo's *Actions* tab.
+- **To check it on your own machine before pushing:**
+  ```bash
+  npm install                         # once, and after package.json changes
+  npm run build && npm run preview
+  ```
+  then open `http://localhost:4321/editioncrafter-odt/`. This serves exactly
+  what GitHub Pages will serve. Don't use `npm run start`: it serves the
+  site without the `/editioncrafter-odt` prefix, so links behave differently.
+- **While working, no build is needed.** `npm run dev` serves the site at
+  `http://localhost:4321/editioncrafter-odt/` and reloads when you save a
+  file. If a change to `data/config.json` doesn't show, stop it and start it
+  again.
+
+**Document folders and database, in practice:**
+
+- These come from the EditionCrafter command-line tool, a separate program.
+  On a Mac, put `npx -y @cu-mkp/editioncrafter-cli@1.3.0-beta.8` in place of
+  `editioncrafter` in the commands above.
+- **The deploy action does not run them.** It only does the site build, from
+  whatever is committed. So after running either one, commit the changed
+  files in `public/` (and `data/config.json`), then push.
+- The full procedure, with checks, is in [rebuild-mac.md](rebuild-mac.md)
+  (steps 3 to 7) and [rebuild-codespaces.md](rebuild-codespaces.md). The
+  tools themselves are explained in
+  [editioncrafter-process-explained.md](editioncrafter-process-explained.md)
+  and [editioncrafter-database-explained.md](editioncrafter-database-explained.md).
+
 ## How deep does the change go?
 
 Start at the top and go down only as far as you need to.
 
-| Level | What you change | Example features | Rebuild needed? |
+| Level | What you change | Example features | What has to be built |
 |---|---|---|---|
-| 1 | `data/config.json` | Labels, which database, which viewer | Yes (read at build time) |
-| 2 | Astro pages and components in `src/` | New pages, navbar, branding, About text | Yes |
-| 3 | CSS | Colours, fonts, spacing, how TEI text looks | Yes |
-| 4 | Your own React components | Pages that query the database, custom wrappers | Yes |
-| 5 | The data: TEI, Corpora scripts, database | Filter groups, image metadata, motif lists | Regenerate data, then rebuild |
-| 6 | The EditionCrafter package itself | Viewer behaviour, theme colours, load order | Fork or change upstream |
+| 1 | `data/config.json` | Labels, which database, which viewer | Site build |
+| 2 | Astro pages and components in `src/` | New pages, navbar, branding, About text | Site build |
+| 3 | CSS | Colours, fonts, spacing, how TEI text looks | Site build |
+| 4 | Your own React components | Pages that query the database, custom wrappers | `npm install` if you added a library, then site build |
+| 5 | The data: TEI, Corpora scripts, database | Filter groups, image metadata, motif lists | Document folders and/or database, commit `public/`, then site build |
+| 6 | The EditionCrafter package itself | Viewer behaviour, theme colours, load order | New package version, `npm install`, then site build |
 
-Every change goes live the same way: push to `main`, and
-`.github/workflows/deploy.yml` rebuilds the site and publishes it to GitHub
-Pages.
+Every change goes live the same way: commit, push to `main`, and the deploy
+action does the site build and publishes it (see above).
 
 ## Level 1: `data/config.json`
 
-Every page imports this file. Its values are fixed into the page **when the
-site is built**, so changing it needs a rebuild.
+Every page imports this file. Its values are copied into the pages **during
+the site build** (`npm run build`), not read when someone visits. A change
+reaches the live site only after it is pushed and the deploy action has
+rebuilt the site.
 
 | Key | Used by | Effect |
 |---|---|---|
@@ -66,8 +113,8 @@ switches Tag Explorer **off**.
 **Trap: in Tag Explorer mode most viewer options are ignored.** The viewer
 also supports `notesURL` (a Markdown "Notes" layer), `glossaryURL` and
 `threePanel` (a third pane). But Tag Explorer passes on only `documentName`,
-`transcriptionTypes`, `baseURL` and `manifestPath`; it builds the rest itself
-from the database. Adding `notesURL`, `glossaryURL` or `threePanel` to
+`transcriptionTypes`, `baseURL` and `manifestPath`; it works out the rest
+itself, in the visitor's browser, from the database. Adding `notesURL`, `glossaryURL` or `threePanel` to
 `config.json` therefore does nothing while `tagExplorer` is `"true"`.
 *(Read from the code: `TagExplore/index.jsx`, `generateECProps`.)* To use
 them, see Level 4.
@@ -210,7 +257,7 @@ React components can't be written inside `.astro` files directly. Put them in
 
 **Trap: props from `.astro` must be plain data.** Strings, numbers, arrays and
 objects work. Functions and components don't survive being handed to a
-`client:only` component. If a feature needs a function, build it inside the
+`client:only` component. If a feature needs a function, write it inside the
 `.jsx` file.
 
 ### Use the plain viewer with notes, glossary or a third pane
@@ -312,12 +359,12 @@ so they change without touching `src/`.
 
 | Feature | Comes from | How to change it |
 |---|---|---|
-| Sidebar filter groups (Designer, Printmaker, …) and their values | `taxonomies` and `tags` tables in the database | Corpora, then rebuild the database. See [editioncrafter-database-explained.md](editioncrafter-database-explained.md) |
-| Motif names in filters and tags | The TEI header's motif list | `update_motifs` / `update_tei`. See [update-motifs-explained.md](update-motifs-explained.md) and [missing-motifs.md](missing-motifs.md) |
-| Document list and names | `documents` table (`name`, `local_id`) | Database build. `local_id` must equal the folder name in `public/` |
+| Sidebar filter groups (Designer, Printmaker, …) and their values | `taxonomies` and `tags` tables in the database | Change Corpora, run `update_tei`, then regenerate the database (`editioncrafter database`). See [editioncrafter-database-explained.md](editioncrafter-database-explained.md) |
+| Motif names in filters and tags | The TEI header's motif list | `update_motifs` / `update_tei`, then regenerate the document folders and the database. See [update-motifs-explained.md](update-motifs-explained.md) and [missing-motifs.md](missing-motifs.md) |
+| Document list and names | `documents` table (`name`, `local_id`) | Regenerate the database (`editioncrafter database`). `local_id` must equal the folder name in `public/` |
 | Image metadata panel under each image | Each canvas's `metadata` in the IIIF manifest | `editioncrafter process`. The panel shows each value; a value starting with `http` becomes a link |
-| What the TEI text says and its markup | TEI files | FairCopy, then `editioncrafter process` |
-| New fields pulled from Corpora | `src/scripts/tei.mjs`, `bin/*.js` | Change the scripts. See [generate-tei-explained.md](generate-tei-explained.md) and [update-tei-explained.md](update-tei-explained.md) |
+| What the TEI text says and its markup | TEI files | FairCopy, then regenerate the document folders (`editioncrafter process`) and the database |
+| New fields pulled from Corpora | `src/scripts/tei.mjs`, `bin/*.js` | Change the scripts, run them, then regenerate the document folders and the database. See [generate-tei-explained.md](generate-tei-explained.md) and [update-tei-explained.md](update-tei-explained.md) |
 
 *(Image metadata panel read from the code: `ImageView.js` and
 `ImageMetadata.js`. The panel expects `metadata` as a plain object of
@@ -354,7 +401,13 @@ Before upgrading the pinned version, re-check the traps in this guide.
 ## Checklist for a new feature
 
 1. Find its level in the table above and start there.
-2. Test it locally with `npm run dev`. To check links and file paths the way
-   the live site serves them, also run `npm run build && npm run preview`.
-3. Push to `main`, and check the live site once the deploy action finishes.
-4. Add the feature to this guide.
+2. If it is a data change, regenerate the document folders and/or the
+   database first (see "What "build" means" above).
+3. Try it with `npm run dev`. Then do a site build and check that:
+   `npm run build && npm run preview`, at
+   `http://localhost:4321/editioncrafter-odt/`.
+4. Commit everything that changed, including `public/` and
+   `data/config.json` for data changes, and push to `main`.
+5. When the deploy action on the *Actions* tab finishes, check the live
+   site.
+6. Add the feature to this guide.
