@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/manifest.json",
+	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -3461,81 +3461,76 @@
 					}
 				},
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/tei/transcription/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/tei/translation/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/html/transcription/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/html/translation/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0001"
 						}
 					]
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1973-95",
-				"URI": "https://id.rijksmuseum.nl/200463899"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -3552,7 +3547,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0002"
 						}
 					]
 				}
@@ -9227,24 +9222,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6173",
-				"URI": "https://id.rijksmuseum.nl/200418058"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -9261,7 +9251,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -15588,24 +15578,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1974-111",
-				"URI": "https://id.rijksmuseum.nl/200464022"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -15622,7 +15607,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -21570,24 +21555,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6182",
-				"URI": "https://id.rijksmuseum.nl/200484848"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -21604,7 +21584,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -26272,24 +26252,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6185",
-				"URI": "https://id.rijksmuseum.nl/200484846"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -26306,7 +26281,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0006"
 						}
 					]
 				}
@@ -31142,24 +31117,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1973-91",
-				"URI": "https://id.rijksmuseum.nl/200463895"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -31176,7 +31146,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0007"
 						}
 					]
 				}
@@ -40366,24 +40336,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6183",
-				"URI": "https://id.rijksmuseum.nl/200484852"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -40400,7 +40365,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -44095,24 +44060,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1973-89",
-				"URI": "https://id.rijksmuseum.nl/200463893"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -44129,7 +44089,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0010"
 						}
 					]
 				}
@@ -47056,24 +47016,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6184",
-				"URI": "https://id.rijksmuseum.nl/200484850"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -47090,7 +47045,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -50498,24 +50453,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1973-93",
-				"URI": "https://id.rijksmuseum.nl/200463897"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -50532,7 +50482,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0012"
 						}
 					]
 				}
@@ -54892,24 +54842,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6178",
-				"URI": "https://id.rijksmuseum.nl/200484839"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -54926,7 +54871,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0013"
 						}
 					]
 				}
@@ -58895,24 +58840,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1973-92",
-				"URI": "https://id.rijksmuseum.nl/200463896"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -58929,7 +58869,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0014"
 						}
 					]
 				}
@@ -62359,24 +62299,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6172",
-				"URI": "https://id.rijksmuseum.nl/200484836"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -62393,7 +62328,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0015"
 						}
 					]
 				}
@@ -68902,24 +68837,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6186",
-				"URI": "https://id.rijksmuseum.nl/200416001"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -68936,7 +68866,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0016"
 						}
 					]
 				}
@@ -72837,24 +72767,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6179",
-				"URI": "https://id.rijksmuseum.nl/200484833"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -72871,7 +72796,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//grottesco_in_diversche_manieren/iiif/canvas/f0017"
 						}
 					]
 				}
@@ -77644,12 +77569,7 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-OB-6177",
-				"URI": "https://id.rijksmuseum.nl/200484832"
-			}
+			]
 		}
 	],
 	"label": {

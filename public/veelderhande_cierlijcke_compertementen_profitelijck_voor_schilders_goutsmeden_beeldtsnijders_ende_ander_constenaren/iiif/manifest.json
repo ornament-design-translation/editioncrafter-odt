@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/manifest.json",
+	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -1791,81 +1791,76 @@
 					}
 				},
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/tei/transcription/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/tei/translation/f0001.xml",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/html/transcription/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/html/translation/f0001.html",
+								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0001"
 						}
 					]
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397A",
-				"URI": "https://id.rijksmuseum.nl/200484572"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1882,7 +1877,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0002"
 						}
 					]
 				}
@@ -1894,24 +1889,19 @@
 					"Veelderhande cierli… (2)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "BI-1885-1342-12",
-				"URI": "https://id.rijksmuseum.nl/200624051"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1928,7 +1918,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -2726,24 +2716,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397I",
-				"URI": "https://id.rijksmuseum.nl/200484560"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -2760,7 +2745,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -2941,24 +2926,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397N",
-				"URI": "https://id.rijksmuseum.nl/200484562"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -2975,7 +2955,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -4115,24 +4095,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397L",
-				"URI": "https://id.rijksmuseum.nl/200484578"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -4149,7 +4124,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0006"
 						}
 					]
 				}
@@ -4539,24 +4514,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397P",
-				"URI": "https://id.rijksmuseum.nl/200484568"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -4573,7 +4543,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0007"
 						}
 					]
 				}
@@ -5678,24 +5648,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397O",
-				"URI": "https://id.rijksmuseum.nl/200484570"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -5712,7 +5677,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0008"
 						}
 					]
 				}
@@ -6836,24 +6801,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397G",
-				"URI": "https://id.rijksmuseum.nl/200484571"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -6870,7 +6830,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -7496,24 +7456,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397J",
-				"URI": "https://id.rijksmuseum.nl/200455001"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -7530,7 +7485,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0010"
 						}
 					]
 				}
@@ -8297,24 +8252,19 @@
 						]
 					}
 				}
-			],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "RP-P-1952-397H",
-				"URI": "https://id.rijksmuseum.nl/200484574"
-			}
+			]
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8331,7 +8281,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -8343,24 +8293,19 @@
 					"Veelderhande cierli… (11)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "BI-1885-1342-4",
-				"URI": "https://id.rijksmuseum.nl/200623985"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8377,7 +8322,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0012"
 						}
 					]
 				}
@@ -8389,24 +8334,19 @@
 					"Veelderhande cierli… (12)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "BI-1885-1342-5",
-				"URI": "https://id.rijksmuseum.nl/200623990"
-			}
+			"annotations": []
 		},
 		{
-			"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013",
+			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013/annotationpage/0",
+					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013/annotationpage/0/annotation/0",
+							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8423,7 +8363,7 @@
 									}
 								]
 							},
-							"target": "https://performant-software.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013"
+							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//veelderhande_cierlijcke_compertementen_profitelijck_voor_schilders_goutsmeden_beeldtsnijders_ende_ander_constenaren/iiif/canvas/f0013"
 						}
 					]
 				}
@@ -8435,12 +8375,7 @@
 					"Veelderhande cierli… (13)"
 				]
 			},
-			"annotations": [],
-			"metadata": {
-				"Institution": "Rijksmuseum",
-				"Identifier": "BI-1885-1342-2",
-				"URI": "https://id.rijksmuseum.nl/200623973"
-			}
+			"annotations": []
 		}
 	],
 	"label": {
