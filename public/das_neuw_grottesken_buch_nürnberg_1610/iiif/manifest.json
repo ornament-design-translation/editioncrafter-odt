@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/manifest.json",
+	"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -47,76 +47,76 @@
 			},
 			"annotations": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0001.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/translation/f0001.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/translation/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/2",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0001.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/3",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/translation/f0001.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/translation/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0001"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -133,7 +133,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0002"
 						}
 					]
 				}
@@ -148,16 +148,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -174,7 +174,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -189,16 +189,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -215,7 +215,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -567,16 +567,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -593,7 +593,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -1204,16 +1204,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1230,7 +1230,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0006"
 						}
 					]
 				}
@@ -1812,16 +1812,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1838,7 +1838,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0007"
 						}
 					]
 				}
@@ -2484,16 +2484,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -2510,7 +2510,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0008"
 						}
 					]
 				}
@@ -3290,16 +3290,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -3316,7 +3316,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -3871,16 +3871,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -3897,7 +3897,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0010"
 						}
 					]
 				}
@@ -4495,16 +4495,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -4521,7 +4521,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -5272,16 +5272,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -5298,7 +5298,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0012"
 						}
 					]
 				}
@@ -6350,16 +6350,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -6376,7 +6376,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0013"
 						}
 					]
 				}
@@ -7750,16 +7750,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -7776,7 +7776,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0014"
 						}
 					]
 				}
@@ -8044,16 +8044,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8070,7 +8070,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0015"
 						}
 					]
 				}
@@ -8877,16 +8877,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8903,7 +8903,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0016"
 						}
 					]
 				}
@@ -9997,16 +9997,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -10023,7 +10023,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0017"
 						}
 					]
 				}
@@ -10515,16 +10515,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -10541,7 +10541,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0018"
 						}
 					]
 				}
@@ -11159,16 +11159,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -11185,7 +11185,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0019"
 						}
 					]
 				}
@@ -12055,16 +12055,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -12081,7 +12081,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0020"
 						}
 					]
 				}
@@ -12629,16 +12629,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -12655,7 +12655,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0021"
 						}
 					]
 				}
@@ -13357,16 +13357,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -13383,7 +13383,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0022"
 						}
 					]
 				}
@@ -14465,16 +14465,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -14491,7 +14491,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0023"
 						}
 					]
 				}
@@ -14506,16 +14506,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -14532,7 +14532,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0024"
 						}
 					]
 				}
@@ -15565,16 +15565,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -15591,7 +15591,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0025"
 						}
 					]
 				}
@@ -16034,16 +16034,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -16060,7 +16060,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f026"
 						}
 					]
 				}
@@ -16075,16 +16075,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -16101,7 +16101,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
 						}
 					]
 				}
@@ -16582,50 +16582,50 @@
 					}
 				},
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0026.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0026.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0026.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0026.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0026"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -16642,7 +16642,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0027"
 						}
 					]
 				}
@@ -17512,16 +17512,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -17538,7 +17538,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0028"
 						}
 					]
 				}
@@ -18325,16 +18325,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -18351,7 +18351,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0029"
 						}
 					]
 				}
@@ -19305,16 +19305,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -19331,7 +19331,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0030"
 						}
 					]
 				}
@@ -19768,16 +19768,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -19794,7 +19794,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0031"
 						}
 					]
 				}
@@ -20230,16 +20230,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -20256,7 +20256,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0032"
 						}
 					]
 				}
@@ -21315,16 +21315,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -21341,7 +21341,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0033"
 						}
 					]
 				}
@@ -22316,16 +22316,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -22342,7 +22342,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0034"
 						}
 					]
 				}
@@ -22862,16 +22862,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -22888,7 +22888,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0035"
 						}
 					]
 				}
@@ -23663,16 +23663,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -23689,7 +23689,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0036"
 						}
 					]
 				}
@@ -24153,16 +24153,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -24179,7 +24179,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0037"
 						}
 					]
 				}
@@ -25027,16 +25027,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -25053,7 +25053,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0038"
 						}
 					]
 				}
@@ -25436,16 +25436,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -25462,7 +25462,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0039"
 						}
 					]
 				}
@@ -26182,16 +26182,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -26208,7 +26208,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0040"
 						}
 					]
 				}
@@ -26673,16 +26673,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -26699,7 +26699,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0041"
 						}
 					]
 				}
@@ -27247,16 +27247,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -27273,7 +27273,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0042"
 						}
 					]
 				}
@@ -27885,16 +27885,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -27911,7 +27911,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0043"
 						}
 					]
 				}
@@ -28319,16 +28319,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -28345,7 +28345,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0044"
 						}
 					]
 				}
@@ -28949,16 +28949,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -28975,7 +28975,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0045"
 						}
 					]
 				}
@@ -29243,16 +29243,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -29269,7 +29269,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0046"
 						}
 					]
 				}
@@ -29838,16 +29838,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -29864,7 +29864,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0047"
 						}
 					]
 				}
@@ -30582,16 +30582,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -30608,7 +30608,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0049"
 						}
 					]
 				}
@@ -31021,16 +31021,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -31047,7 +31047,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0050"
 						}
 					]
 				}
@@ -31770,16 +31770,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -31796,7 +31796,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
 						}
 					]
 				}
@@ -32544,50 +32544,50 @@
 					}
 				},
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0051.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/tei/transcription/f0051.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0051.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/html/transcription/f0051.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0051"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -32604,7 +32604,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0052"
 						}
 					]
 				}
@@ -32935,16 +32935,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -32961,7 +32961,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0053"
 						}
 					]
 				}
@@ -33426,16 +33426,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33452,7 +33452,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0054"
 						}
 					]
 				}
@@ -33580,16 +33580,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33606,7 +33606,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0055"
 						}
 					]
 				}
@@ -34460,16 +34460,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -34486,7 +34486,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0056"
 						}
 					]
 				}
@@ -35125,16 +35125,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -35151,7 +35151,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0057"
 						}
 					]
 				}
@@ -35545,16 +35545,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -35571,7 +35571,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0058"
 						}
 					]
 				}
@@ -36175,16 +36175,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -36201,7 +36201,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0059"
 						}
 					]
 				}
@@ -36595,16 +36595,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -36621,7 +36621,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//das_neuw_grottesken_buch_nürnberg_1610/iiif/canvas/f0060"
 						}
 					]
 				}

@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//volatilium_varii_generis_b/iiif/manifest.json",
+	"id": "https://printexplorer.odtproject.org/editioncrafter-odt//volatilium_varii_generis_b/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//volatilium_varii_generis_b/iiif/canvas/f0001"
 						}
 					]
 				}

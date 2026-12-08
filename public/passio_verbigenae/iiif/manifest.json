@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/manifest.json",
+	"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
 						}
 					]
 				}
@@ -1410,76 +1410,76 @@
 					}
 				},
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/tei/transcription/f000.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/tei/transcription/f000.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/tei/translation/f000.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/tei/translation/f000.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/2",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/2",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/html/transcription/f000.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/html/transcription/f000.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/3",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000/annotationPage/1/annotation/3",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/html/translation/f000.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/html/translation/f000.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f000"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -1496,7 +1496,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f001"
 						}
 					]
 				}
@@ -3156,16 +3156,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -3182,7 +3182,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f002"
 						}
 					]
 				}
@@ -4182,16 +4182,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -4208,7 +4208,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f003"
 						}
 					]
 				}
@@ -5718,16 +5718,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -5744,7 +5744,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f004"
 						}
 					]
 				}
@@ -7257,16 +7257,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -7283,7 +7283,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f005"
 						}
 					]
 				}
@@ -8302,16 +8302,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -8328,7 +8328,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f006"
 						}
 					]
 				}
@@ -9518,16 +9518,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -9544,7 +9544,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f007"
 						}
 					]
 				}
@@ -10883,16 +10883,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -10909,7 +10909,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f008"
 						}
 					]
 				}
@@ -11761,16 +11761,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -11787,7 +11787,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f009"
 						}
 					]
 				}
@@ -12810,16 +12810,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -12836,7 +12836,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f010"
 						}
 					]
 				}
@@ -13968,16 +13968,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -13994,7 +13994,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f011"
 						}
 					]
 				}
@@ -14815,16 +14815,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -14841,7 +14841,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f012"
 						}
 					]
 				}
@@ -15232,16 +15232,16 @@
 			]
 		},
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -15258,7 +15258,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//passio_verbigenae/iiif/canvas/f013"
 						}
 					]
 				}
