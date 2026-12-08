@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/manifest.json",
+	"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001",
+			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -47,34 +47,34 @@
 			},
 			"annotations": [
 				{
-					"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/tei/transcription/f0001.xml",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/html/transcription/f0001.html",
+								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://ornament-design-translation.github.io/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//landscape_with_animals/iiif/canvas/f0001"
 						}
 					]
 				}
