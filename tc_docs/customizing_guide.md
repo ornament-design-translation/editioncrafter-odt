@@ -42,11 +42,11 @@ For how the viewer loads and where it fails, see
 | Part | File | State |
 |---|---|---|
 | Home page (the viewer) | `src/pages/index.astro` | Template default. Shows Tag Explorer, because `config.json` has `"tagExplorer": "true"` |
-| Record list | `src/pages/records.astro` | Template default. **Empty for O:D:T** (see [The Record List page](#the-record-list-page)) but still linked from the navbar |
+| Record list | `src/pages/_records.astro` | Template default, **switched off** because it is empty for O:D:T (see [The Record List page](#the-record-list-page)) |
 | About page | `src/pages/about.astro` | **Placeholder "Lorem ipsum" text** |
-| Navbar | `src/components/Navbar.astro` | EditionCrafter logo and name, two links |
+| Navbar | `src/components/Navbar.astro` | EditionCrafter logo and name, one link (About). The Record List link is commented out |
 | Favicon | `public/ec_logo.svg` | EditionCrafter logo |
-| Page titles | each page's `<title>` | "EditionCrafter", "Record List", "About" |
+| Page titles | each page's `<title>` | "EditionCrafter", "About" |
 | Colours, fonts, viewer layout | inside the EditionCrafter package | Package defaults (dark red `#792421`, Google Fonts) |
 
 ## What "build" means in this guide
@@ -122,12 +122,12 @@ rebuilt the site.
 |---|---|---|
 | `documentName` | viewer | Title shown in the viewer's navigation bar |
 | `transcriptionTypes` | viewer | Names in the text-layer menu. Keys must match the TEI `<text xml:id>`s; values are the labels, so `"translation": "English translation"` is fine |
-| `dbUrl` | Tag Explorer, Record List | Which `.sqlite` file in `public/` to load |
+| `dbUrl` | Tag Explorer, Record List (switched off) | Which `.sqlite` file in `public/` to load |
 | `baseURL` | Tag Explorer | Where document folders live (`<baseURL>/<local_id>/…`) |
 | `manifestPath` | Tag Explorer | Path of each manifest inside its folder. Default `/iiif/manifest.json` |
 | `tagExplorer` | `index.astro` | `"true"` shows Tag Explorer; anything else shows the plain viewer |
-| `recordLabel` | Record List | Heading of the record list. Default "Records" |
-| `viewerUrl` | Record List | Where record links point (the viewer page) |
+| `recordLabel` | Record List (switched off) | Heading of the record list. Default "Records" |
+| `viewerUrl` | Record List (switched off) | Where record links point (the viewer page) |
 
 **Trap: `tagExplorer` is the string `"true"`, not the boolean.**
 `index.astro` compares it with `=== "true"`, so `true` without quotes
@@ -148,6 +148,12 @@ Astro makes every file in `src/pages/` into a page, so a new page needs no
 registration. `src/pages/team.astro` becomes `/editioncrafter-odt/team`, and
 subfolders become nested URLs. Plain `.md` files there also become pages.
 Names starting with `_` are skipped.
+
+To **switch a page off** without deleting it, put `_` in front of its file
+name and comment out its link in `Navbar.astro` with `{/* … */}`. Commenting
+out the link alone is not enough: the page would still be built at its URL.
+The Record List page is switched off this way (see
+[The Record List page](#the-record-list-page)).
 
 ### Add a page
 
@@ -247,7 +253,7 @@ Useful hooks, each read from the beta.11 source:
 |---|---|
 | `.editioncrafter` | The whole viewer |
 | `.tag-explore`, `.tag-explore-sidebar` | Tag Explorer and its sidebar |
-| `.editioncrafter-record-list` | Record List page |
+| `.editioncrafter-record-list` | Record List page (switched off) |
 | `.transcriptionViewComponent`, `.transcriptContent` | The text pane |
 | `tei-p`, `tei-hi`, `tei-head`, `tei-note`, … | The TEI text. Each TEI element keeps its name with `tei-` in front |
 | `tei-hi[rend="italic"]` | TEI attributes are kept too, so you can style by them |
@@ -357,8 +363,8 @@ Notes:
 
 ### The Record List page
 
-**For O:D:T the Record List page is empty.** It shows "Records (0)", and
-both of its sidebar filter lists are empty. *(Read from the code and checked
+**The Record List page is switched off, because for O:D:T it is empty.** When
+built, it shows "Records (0)", and both of its sidebar filter lists are empty. *(Read from the code and checked
 against `public/odt-dec-2026.sqlite`; not opened in a browser.)*
 
 The reason is that it lists **tagged text**, and O:D:T tags **images**:
@@ -371,11 +377,20 @@ The reason is that it lists **tagged text**, and O:D:T tags **images**:
   the December 2026 database are zones, and there are no `div` or `seg`
   elements, so the page has nothing to list.
 
-The page and its navbar link came with the template, and the site still
-includes them. If O:D:T ever tags its transcriptions with `<div>` and
-`<seg>`, the page would start listing them after the next database
-regeneration. In that case, also pass `layers` in `records.astro`. Each
-record draws a phrase table that starts with `Object.keys(ctx.layers)`, and
+The page and its navbar link came with the template. They were switched off in
+December 2026:
+
+- `src/pages/records.astro` was renamed `src/pages/_records.astro`, so the
+  site build skips it.
+- Its link in `src/components/Navbar.astro` was commented out.
+
+Like any change to `src/`, this reaches the live site only once it is pushed
+to `main`. After that, `/editioncrafter-odt/records/` gives a "not found" page.
+
+**To bring it back**, if O:D:T ever tags its transcriptions with `<div>` and
+`<seg>`: rename the file to `records.astro`, uncomment the link, regenerate the
+database, and run the site build (`npm run build`). Also pass `layers` in
+`records.astro`. Each record draws a phrase table that starts with `Object.keys(ctx.layers)`, and
 without `layers` that would throw as soon as the first record is drawn:
 
 ```astro
