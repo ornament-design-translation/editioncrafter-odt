@@ -3,20 +3,20 @@
 		"http://www.w3.org/ns/anno.jsonld",
 		"http://iiif.io/api/presentation/3/context.json"
 	],
-	"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/manifest.json",
+	"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/manifest.json",
 	"type": "Manifest",
 	"items": [
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -33,7 +33,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
 						}
 					]
 				}
@@ -47,50 +47,50 @@
 			},
 			"annotations": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1/annotation/0",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/tei/transcription/f0001.xml",
+								"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/tei/transcription/f0001.xml",
 								"format": "text/xml",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
 						},
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1/annotation/1",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001/annotationPage/1/annotation/1",
 							"type": "Annotation",
 							"motivation": "supplementing",
 							"body": {
-								"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/html/transcription/f0001.html",
+								"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/html/transcription/f0001.html",
 								"format": "text/html",
 								"type": "TextPartial",
 								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0001"
 						}
 					]
 				}
 			]
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -107,7 +107,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0002"
 						}
 					]
 				}
@@ -122,16 +122,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -148,7 +148,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0003"
 						}
 					]
 				}
@@ -163,16 +163,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -189,7 +189,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0004"
 						}
 					]
 				}
@@ -204,16 +204,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -230,7 +230,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0005"
 						}
 					]
 				}
@@ -245,16 +245,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -271,7 +271,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0007"
 						}
 					]
 				}
@@ -286,16 +286,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -312,7 +312,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0008"
 						}
 					]
 				}
@@ -327,16 +327,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -353,7 +353,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0009"
 						}
 					]
 				}
@@ -368,16 +368,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -394,7 +394,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0011"
 						}
 					]
 				}
@@ -409,16 +409,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -435,7 +435,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0014"
 						}
 					]
 				}
@@ -450,16 +450,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -476,7 +476,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0015"
 						}
 					]
 				}
@@ -491,16 +491,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -517,7 +517,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0016"
 						}
 					]
 				}
@@ -532,16 +532,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -558,7 +558,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0017"
 						}
 					]
 				}
@@ -573,16 +573,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -599,7 +599,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0019"
 						}
 					]
 				}
@@ -614,16 +614,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -640,7 +640,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0020"
 						}
 					]
 				}
@@ -655,16 +655,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -681,7 +681,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0024"
 						}
 					]
 				}
@@ -696,16 +696,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -722,7 +722,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0025"
 						}
 					]
 				}
@@ -737,16 +737,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -763,7 +763,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0026"
 						}
 					]
 				}
@@ -778,16 +778,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -804,7 +804,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0027"
 						}
 					]
 				}
@@ -819,16 +819,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -845,7 +845,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0028"
 						}
 					]
 				}
@@ -860,16 +860,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -886,7 +886,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0029"
 						}
 					]
 				}
@@ -901,16 +901,16 @@
 			"annotations": []
 		},
 		{
-			"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030",
+			"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030",
 			"type": "Canvas",
 			"items": [
 				{
-					"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030/annotationpage/0",
+					"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030/annotationpage/0",
 					"type": "AnnotationPage",
 					"items": [
 						{
 							"@context": "https://www.w3.org/ns/anno.jsonld",
-							"id": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030/annotationpage/0/annotation/0",
+							"id": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030/annotationpage/0/annotation/0",
 							"type": "Annotation",
 							"motivation": "painting",
 							"body": {
@@ -927,7 +927,7 @@
 									}
 								]
 							},
-							"target": "https://printexplorer.odtproject.org/editioncrafter-odt//fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030"
+							"target": "https://printexplorer.odtproject.org/fontane_diverse_che_si_vedano_nel'alma_città_di_roma_e_altre_parte_d'italia/iiif/canvas/f0030"
 						}
 					]
 				}
