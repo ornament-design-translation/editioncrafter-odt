@@ -1,12 +1,12 @@
 {
   "id": "ec",
   "documentName": "Ornament : Design : Translation",
-  "dbUrl": "/editioncrafter-odt/odt-dec-2026.sqlite",
+  "dbUrl": "/odt-dec-2026.sqlite",
   "transcriptionTypes": {
     "translation": "Translation",
     "transcription": "Transcription"
   },
-  "viewerUrl": "/editioncrafter-odt",
+  "viewerUrl": "/",
   "tagExplorer": "true",
-  "baseURL": "/editioncrafter-odt"
+  "baseURL": "/"
 }
