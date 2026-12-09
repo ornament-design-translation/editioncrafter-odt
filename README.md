@@ -2,6 +2,31 @@
 
 This repo is based on the "EditionCrafter Project React Template" and works the same way except we have added a couple of O:D:T specific scripts for integration with Corpora. These scripts are described below and then the original README follows after that.
 
+## The live site
+
+The site is published at **https://printexplorer.odtproject.org**. Every push to `main` rebuilds it and publishes it with GitHub Pages (`.github/workflows/deploy.yml`). Until 8 December 2026 it was at `https://ornament-design-translation.github.io/editioncrafter-odt/`, and old links there redirect to the new address.
+
+The site is served from the top of the domain, so these settings must stay as they are:
+
+| Setting | Value |
+|---|---|
+| `base` in `astro.config.mjs` | `"/"` |
+| `baseURL` in `data/config.json` | `""` (not `"/"`) |
+| `dbUrl` in `data/config.json` | `"/odt-dec-2026.sqlite"`, or whichever database is current |
+| `-u` when generating the document folders | `https://printexplorer.odtproject.org`, with no trailing `/` |
+
+To regenerate the document folders:
+
+```bash
+editioncrafter process -f data/processing_output -o public -u https://printexplorer.odtproject.org
+```
+
+Use version `1.3.0-beta.8` of the EditionCrafter CLI, which the Codespace installs. The `npm install -g @cu-mkp/editioncrafter-cli` command in the template's instructions below installs `1.3.0`, whose databases break the site. On a Mac, use `npx -y @cu-mkp/editioncrafter-cli@1.3.0-beta.8` in place of `editioncrafter`.
+
+The custom domain is set in the repo's **Settings → Pages**.
+
+Step-by-step guides to rebuilding, checking and customizing the site are in [`tc_docs/`](tc_docs/), starting with [rebuild-codespaces](tc_docs/rebuild-codespaces.md) or [rebuild-mac](tc_docs/rebuild-mac.md). Each guide also has a PDF version.
+
 ## O:D:T Scripts
 
 The following scripts are included to pull in data from the O:D:T Corpora database as needed.
@@ -24,6 +49,8 @@ Running `update_tei` will update the TEI header of any XML files in the `data/fo
 Running `generate_tei` will pull all the most recent data from Corpora and generate fresh (un-annotated) TEI files in `data/processing_output` corresponding to any files in `data/processing_input`. To generate fresh TEI files for all series in Corpora, run `generate_tei --mode all`. To generate a fresh TEI file only for one specified series, run `generate_tei -s "<series title>"`.
 
 # EditionCrafter Project React Template
+
+> The template's setup steps below (`BASE_DIR`, `npm run start`) describe a fresh project. This repo is already set up for O:D:T as described above.
 
 [![DOI](https://zenodo.org/badge/883392542.svg)](https://doi.org/10.5281/zenodo.16755979)
 
