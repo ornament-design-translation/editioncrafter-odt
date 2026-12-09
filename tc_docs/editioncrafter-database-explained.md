@@ -117,7 +117,7 @@ The Tag Explorer (`src/pages/index.astro` → `TagExplore`) downloads the
 whole file, opens it in the browser, and from it:
 
 - lists the documents, using **name** for display and **ID** to find the
-  document at `/editioncrafter-odt/<ID>/iiif/manifest.json`
+  document at `/<ID>/iiif/manifest.json`
 - builds the sidebar filters from the filter groups, categories and tags
 - finds the pages and areas that match the chosen filters
 

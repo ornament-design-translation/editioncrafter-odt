@@ -11,7 +11,7 @@ directly.
 - **Run it with:**
   ```bash
   editioncrafter process -f data/processing_output -o public \
-    -u https://ornament-design-translation.github.io/editioncrafter-odt
+    -u https://printexplorer.odtproject.org
   ```
   (on a Mac, put `npx -y @cu-mkp/editioncrafter-cli@1.3.0-beta.8` in place of `editioncrafter`.
   See the [rebuild guides](rebuild-mac.md))

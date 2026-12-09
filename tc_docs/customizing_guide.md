@@ -18,6 +18,7 @@ For how the viewer loads and where it fails, see
 ## Contents
 
 - [What is generic now](#what-is-generic-now)
+- [Where the site lives](#where-the-site-lives)
 - [What "build" means in this guide](#what-build-means-in-this-guide)
 - [How deep does the change go?](#how-deep-does-the-change-go)
 - [Level 1: `data/config.json`](#level-1-dataconfigjson)
@@ -49,6 +50,26 @@ For how the viewer loads and where it fails, see
 | Page titles | each page's `<title>` | "EditionCrafter", "About" |
 | Colours, fonts, viewer layout | inside the EditionCrafter package | Package defaults (dark red `#792421`, Google Fonts) |
 
+## Where the site lives
+
+Since 8 December 2026 the site is at **https://printexplorer.odtproject.org**,
+served from the top of the domain. Old
+`ornament-design-translation.github.io/editioncrafter-odt/…` links redirect there.
+
+Three settings must agree with that address. Change all three together if
+the site ever moves again:
+
+| Setting | Value now | Under a path (as it was) |
+|---|---|---|
+| `base` in `astro.config.mjs` | `"/"` | `"/editioncrafter-odt"` |
+| `baseURL`, `dbUrl`, `viewerUrl` in `data/config.json` | `""`, `"/odt-dec-2026.sqlite"`, `"/"` | each starting `/editioncrafter-odt` |
+| `-u` when generating the document folders | `https://printexplorer.odtproject.org` | `https://ornament-design-translation.github.io/editioncrafter-odt` |
+
+The domain itself is set in the repo's **Settings → Pages**. GitHub stores it
+as a `CNAME` file on the `gh-pages` branch, and the deploy keeps it there.
+Changing it there commits to `gh-pages` and republishes the site, but
+doesn't touch `main`.
+
 ## What "build" means in this guide
 
 Three different things get built, by three different commands. They are run
@@ -57,7 +78,7 @@ from the top folder of this repo (`editioncrafter-odt/`).
 | Build | What it makes | Command | When it's needed |
 |---|---|---|---|
 | **Site build** | The website itself: Astro turns `src/`, `data/config.json` and everything in `public/` into finished pages in `dist/` | `npm run build` | After any change to `src/`, `data/config.json` or `public/` |
-| **Document folders** | One folder per TEI document, `public/<doc>/` (manifest, HTML and XML of the text) | `editioncrafter process -f data/processing_output -o public -u https://ornament-design-translation.github.io/editioncrafter-odt` | After the TEI files change |
+| **Document folders** | One folder per TEI document, `public/<doc>/` (manifest, HTML and XML of the text) | `editioncrafter process -f data/processing_output -o public -u https://printexplorer.odtproject.org` | After the TEI files change |
 | **Database** | The single `.sqlite` file in `public/` behind the document list, filters and tag search | `editioncrafter database -f data/processing_output -o public/odt-<month>-<year>.sqlite`, then set `dbUrl` in `data/config.json` to the new file | After the TEI files change |
 
 The site build is the one meant by "rebuild" below unless another is named.
@@ -73,11 +94,10 @@ The site build is the one meant by "rebuild" below unless another is named.
   npm install                         # once, and after package.json changes
   npm run build && npm run preview
   ```
-  then open `http://localhost:4321/editioncrafter-odt/`. This serves exactly
-  what GitHub Pages will serve. Don't use `npm run start`: it serves the
-  site without the `/editioncrafter-odt` prefix, so links behave differently.
+  then open `http://localhost:4321/`. This serves exactly what GitHub Pages
+  will serve.
 - **While working, no build is needed.** `npm run dev` serves the site at
-  `http://localhost:4321/editioncrafter-odt/` and reloads when you save a
+  `http://localhost:4321/` and reloads when you save a
   file. If a change to `data/config.json` doesn't show, stop it and start it
   again.
 
@@ -122,8 +142,8 @@ rebuilt the site.
 |---|---|---|
 | `documentName` | viewer | Title shown in the viewer's navigation bar |
 | `transcriptionTypes` | viewer | Names in the text-layer menu. Keys must match the TEI `<text xml:id>`s; values are the labels, so `"translation": "English translation"` is fine |
-| `dbUrl` | Tag Explorer, Record List (switched off) | Which `.sqlite` file in `public/` to load |
-| `baseURL` | Tag Explorer | Where document folders live (`<baseURL>/<local_id>/…`) |
+| `dbUrl` | Tag Explorer, Record List (switched off) | Which `.sqlite` file in `public/` to load, e.g. `"/odt-dec-2026.sqlite"` |
+| `baseURL` | Tag Explorer | Where document folders live (`<baseURL>/<local_id>/…`). **`""` for this site**, not `"/"`: the viewer adds the `/` itself, and `"/"` gives `//caryatidum/…`, which browsers read as a site called "caryatidum" |
 | `manifestPath` | Tag Explorer | Path of each manifest inside its folder. Default `/iiif/manifest.json` |
 | `tagExplorer` | `index.astro` | `"true"` shows Tag Explorer; anything else shows the plain viewer |
 | `recordLabel` | Record List (switched off) | Heading of the record list. Default "Records" |
@@ -145,7 +165,7 @@ them, see Level 4.
 ## Level 2: pages, navbar, branding
 
 Astro makes every file in `src/pages/` into a page, so a new page needs no
-registration. `src/pages/team.astro` becomes `/editioncrafter-odt/team`, and
+registration. `src/pages/team.astro` becomes `/team`, and
 subfolders become nested URLs. Plain `.md` files there also become pages.
 Names starting with `_` are skipped.
 
@@ -164,9 +184,11 @@ The Record List page is switched off this way (see
    <a href={getUrl('team')}>Team</a>
    ```
 3. Use `getUrl('…')` (from `src/util/path.js`) for every link and every file
-   in `public/`. It adds the `/editioncrafter-odt` prefix that GitHub Pages
-   needs. A bare `/team` link works in `npm run dev` but breaks on the live
-   site.
+   in `public/`. It adds the site's base path, `base` in `astro.config.mjs`.
+   Since the move to `printexplorer.odtproject.org` the base is `/`, so a bare
+   `/team` link would also work today. `getUrl` keeps links working if the
+   site ever moves under a path again, as it was at
+   `…github.io/editioncrafter-odt/` until December 2026.
 
 ### Share one layout (recommended before adding several pages)
 
@@ -358,7 +380,7 @@ Notes:
 - Table and column names are in
   [editioncrafter-database-explained.md](editioncrafter-database-explained.md).
 - A link into the viewer has the form
-  `/editioncrafter-odt/#/ec/<local_id>_<page>/f/-1/g`; add `?tagsLeft=<xml_id>`
+  `/#/ec/<local_id>_<page>/f/-1/g`; add `?tagsLeft=<xml_id>`
   to preselect a motif.
 
 ### The Record List page
@@ -385,7 +407,7 @@ December 2026:
 - Its link in `src/components/Navbar.astro` was commented out.
 
 Like any change to `src/`, this reaches the live site only once it is pushed
-to `main`. After that, `/editioncrafter-odt/records/` gives a "not found" page.
+to `main`. It is now live, so `/records/` gives a "not found" page.
 
 **To bring it back**, if O:D:T ever tags its transcriptions with `<div>` and
 `<seg>`: rename the file to `records.astro`, uncomment the link, regenerate the
@@ -459,7 +481,7 @@ Before upgrading the pinned version, re-check the traps in this guide.
    database first (see "What "build" means" above).
 3. Try it with `npm run dev`. Then do a site build and check that:
    `npm run build && npm run preview`, at
-   `http://localhost:4321/editioncrafter-odt/`.
+   `http://localhost:4321/`.
 4. Commit everything that changed, including `public/` and
    `data/config.json` for data changes, and push to `main`.
 5. When the deploy action on the *Actions* tab finishes, check the live

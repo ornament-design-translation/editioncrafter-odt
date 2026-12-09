@@ -46,6 +46,10 @@ data/processing_output/*.xml          ◀── the source of the site
 commit + push to main ──▶ GitHub Action ──▶ GitHub Pages
 ```
 
+Since 8 December 2026 the site is at **https://printexplorer.odtproject.org**,
+served from the top of the domain. Old
+`ornament-design-translation.github.io/editioncrafter-odt/…` links redirect there.
+
 **A file's name is its document's URL.** `public/<name>/` and the database's
 `local_id` both come from the file name in `data/processing_output/`, and they
 must match byte for byte. Renaming a file changes its URL.
@@ -137,11 +141,13 @@ files stay.
 editioncrafter process \
   -f data/processing_output \
   -o public \
-  -u https://ornament-design-translation.github.io/editioncrafter-odt
+  -u https://printexplorer.odtproject.org
 ```
 
-Leave **no trailing `/`** on `-u`. The current build used one, which is why its
-manifests contain `…/editioncrafter-odt//<doc>/…`.
+Use exactly this address: the site's own domain, with **no trailing `/`**.
+A trailing `/` puts `//` into every address in the manifests, and the old
+`github.io/editioncrafter-odt` address would point the texts back at the old
+site.
 
 ### 4. Generate the database
 
@@ -173,14 +179,14 @@ such as `./data/…`, breaks the document IDs.
 Then point the site at it in `data/config.json`:
 
 ```json
-"dbUrl": "/editioncrafter-odt/odt-jan-2027.sqlite",
+"dbUrl": "/odt-jan-2027.sqlite",
 ```
 
 ### 5. Verify
 
 ```bash
 python3 bin/check_public.py public "$DB" \
-  https://ornament-design-translation.github.io/editioncrafter-odt
+  https://printexplorer.odtproject.org
 ```
 
 It must end with `OK`. It checks that every document in the database has a
@@ -209,8 +215,7 @@ your change.
 npm run build && npm run preview
 ```
 
-When Codespaces offers to open the forwarded port, open it and add
-`/editioncrafter-odt/` to the address. The document list and tag filters
+When Codespaces offers to open the forwarded port, open it. The document list and tag filters
 come from your new database. **Transcription text does not**: the manifests
 link to the live site, so you see the live text until you deploy.
 
@@ -233,7 +238,7 @@ GitHub Pages caches files briefly (about 10 minutes). After that:
 ```bash
 python3 - "$DB" <<'EOF'
 import sqlite3, sys, urllib.parse, urllib.request
-BASE = "https://ornament-design-translation.github.io/editioncrafter-odt"
+BASE = "https://printexplorer.odtproject.org"
 con = sqlite3.connect(f"file:{sys.argv[1]}?mode=ro&immutable=1", uri=True)
 bad = 0
 for (i,) in con.execute("select local_id from documents"):

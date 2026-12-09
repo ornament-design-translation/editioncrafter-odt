@@ -1,6 +1,7 @@
 # How the EditionCrafter web app works, and where it fails
 
-This covers what happens in a visitor's browser on the live site: what the app
+This covers what happens in a visitor's browser on the live site
+(https://printexplorer.odtproject.org): what the app
 loads, in what order, what it needs from this repo, and the faults that
 matter most.
 
@@ -69,7 +70,7 @@ runs in the browser.
 It downloads the whole `.sqlite` file named in `dbUrl`, fetches the sql.js
 engine from cdnjs, and opens the database in memory. From the `documents`
 list it makes one entry per document, pointing at
-`/editioncrafter-odt/<local_id>/iiif/manifest.json`.
+`/<local_id>/iiif/manifest.json`.
 
 ### 3. The up-front load (the slow part)
 With more than one document configured, the viewer switches to
@@ -143,11 +144,12 @@ public/<doc>/
   whatever the TEI says (e.g. `caryatidum` uses `f000`)
 
 On the live site each path is served at
-`https://ornament-design-translation.github.io/editioncrafter-odt/<doc>/…`.
+`https://printexplorer.odtproject.org/<doc>/…`.
 For example, `public/a_book_of_ornaments_useful_for_jewellers/html/transcription/f0001.html` is
-`https://ornament-design-translation.github.io/editioncrafter-odt/a_book_of_ornaments_useful_for_jewellers/html/transcription/f0001.html`.
-(The manifests currently spell these addresses with a double slash,
-`…/editioncrafter-odt//a_book_of_ornaments_useful_for_jewellers/…`, which the server accepts.)
+`https://printexplorer.odtproject.org/a_book_of_ornaments_useful_for_jewellers/html/transcription/f0001.html`.
+(Until December 2026 the site was at
+`https://ornament-design-translation.github.io/editioncrafter-odt/`, which now
+redirects here.)
 
 A page with no transcription or translation in the TEI has no
 `<text>/<page>.*` files for that text.

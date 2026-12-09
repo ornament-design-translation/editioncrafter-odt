@@ -55,7 +55,11 @@ npm install                          # once
 npm run build && npm run preview
 ```
 
-Then open `http://localhost:4321/editioncrafter-odt/browse/`. The existing
+Then open `http://localhost:4321/editioncrafter-odt/browse/`. The prototype
+branch was made before the site moved to `printexplorer.odtproject.org`, so it
+still uses the old `/editioncrafter-odt` base path; it would need the same
+three settings changed as the main site (see "Where the site lives" in
+[customizing_guide.md](customizing_guide.md)) before being merged. The existing
 pages (`/`, `/about/`, `/records/`) are unchanged on this branch and still
 work. The Record List page (`/records/`) has since been switched off in the
 main site's code, because it is empty for this project (see
